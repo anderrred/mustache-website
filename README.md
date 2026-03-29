@@ -19,4 +19,4 @@
 2. Open the `index.html` file in any modern web browser. No local server is required.
 
 ## 🔗 Live Demo
-[Insert your GitHub Pages link here once hosted]
+https://anderrred.github.io/mustache-website/
