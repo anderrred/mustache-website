@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+        <head>
+            <meta charset="UTF-8">
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+            <meta http-equiv="X-UA-Compatible" content="ie=edge">
+            <title>Mustache</title>
+            <link href="https://fonts.googleapis.com/css?family=Poller+One&display=swap" rel="stylesheet">
+            <link rel="stylesheet" href="CSS/main.css"/>
+            <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css" integrity="sha384-ggOyR0iXCbMQv3Xipma34MD+dH/1fQ784/j6cY/iJTQUOhcWr7x9JvoRxT2MZw1T" crossorigin="anonymous">
+        </head>
+    <body>
+        <div id="page-wrap">
+        <div class="container-fluid">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-12 bg-img">
+                            <img src="img/logo.jpg" alt="">
+                        </div>
+                        <div class="col-12">
+                            <ul class="menu">
+                                <li>
+                                    <a  href="index.html">HOME</a>
+                                </li>
+                                <li>
+                                    <a href="#">ABOUT</a>
+                                </li>
+                                <li>
+                                    <a href="gallery.html">GALLERY</a>
+                                </li>
+                                <li>
+                                    <a href="#">BLOG</a>
+                                </li>
+                                <li>
+                                    <a href="contact.html">CONTACT</a>
+                                </li>
+                            </ul>
+                        </div>                  
+                    </div>
+                </div>
+            </div>
+        <div id="contact" class="container margin-top">
+            <h2 class="text-center">Contact</h2>
+            <div class="row margin-top">
+                <div class="col-md-4">
+                    <p>Rivne, Ukraine</p>
+                    <p>Phone: +380935517363</p>
+                    <p>Email: example@gmail.com</p>
+                </div>
+                <div class="col-md-8">
+                    <div class="row">
+                        <div class="col-sm-6 form-group">
+                            <input class="form-control" id="name" name="name" onchange="checkUserInput(this)" placeholder="Name*" type="text" required>
+                        </div>
+                        <div class="col-sm-6 form-group">
+                            <input class="form-control" id="email" name="email" onchange="checkUserInput(this)" placeholder="Email*" type="email" required>
+                        </div>
+                    </div>
+                    <textarea class="form-control" id="comments" name="comments" onchange="checkUserInput(this)" placeholder="Comment*" rows="5" required></textarea>
+                    <br>
+                    <div class="row">
+                        <div class="col-md-12 form-group">
+                            <button id="send" class="butn btn-secondary float-right btn-lg" type="submit">Send</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        <footer class="footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-6">
+                        <p class="text-right">©2019, Huts Andrii. All rights reserved.</p>
+                    </div>
+                    <div class="col-6">
+                        <span class="social-join">Join us in social media</span>    
+                        <a class="facebook social-logo" href="https://www.facebook.com" target="_blank"></a>
+                        <a class="twitter social-logo" href="https://twitter.com" target="_blank"></a>
+                        <a class="instagram social-logo" href="https://www.instagram.com" target="_blank"></a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <script src="contact.js"></script>
+    </body>
+</html>
